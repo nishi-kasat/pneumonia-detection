@@ -59,8 +59,8 @@ The model is compiled with the Adam optimizer, binary cross-entropy loss, and ac
 ## Installation
 
 ```bash
-git clone https://github.com/nishi-kasat/pneumonia-detection-cnn.git
-cd pneumonia-detection-cnn
+git clone https://github.com/nishi-kasat/pneumonia-detection.git
+cd pneumonia-detection
 pip install -r requirements.txt
 ```
 
